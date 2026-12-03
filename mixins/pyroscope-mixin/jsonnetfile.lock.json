@@ -38,8 +38,8 @@
           "subdir": "operations/pyroscope/jsonnet/pyroscope-mixin/pyroscope-mixin"
         }
       },
-      "version": "cab9d272f01d0f070f0d8f57b27e90df40a4d012",
-      "sum": "++5mN0tRsOPUzw5XSQ4U4A056bTp7blRIJYse4nHsVA="
+      "version": "1d6a6e5f0d439cf8d5d4da231017155f0793d80f",
+      "sum": "iTq2lFYTxYDC2zk3T4WNG06pt0cTxfMRIVUn0RNQtTg="
     }
   ],
   "legacyImports": false
